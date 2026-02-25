@@ -1,0 +1,7 @@
+bai2.c:38:5:main	8	static
+bai2.c:55:1:AppInitCommon	8	static
+bai2.c:77:10:Read_ADC_Light	16	static
+bai2.c:99:1:MultiSensorScan	16	static
+bai2.c:133:1:LightSensor_MeasureUseDMA	4	static
+bai2.c:143:6:LightSensor_Init1	120	static
+bai2.c:228:6:USART1_Init	32	static

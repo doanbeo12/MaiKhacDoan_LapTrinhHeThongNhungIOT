@@ -1,0 +1,6 @@
+bai1.c:36:5:main	8	static
+bai1.c:53:1:AppInitCommon	8	static
+bai1.c:78:1:MultiSensorScan	16	static
+bai1.c:111:1:Cover_Temperature	16	static
+bai1.c:148:1:ADCTemperature_Init	48	static
+bai1.c:190:6:USART1_Init	32	static
